@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1ed">
+<meta name="description" content="Portfólio fotográfico de Beatriz.">
+<title>Beatriz — Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#">BEATRIZ<span>.</span></a>
+  <span class="header-label">PORTFÓLIO FOTOGRÁFICO</span>
+  <a class="insta" id="instagram" href="#" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+</header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">BOOK DIGITAL <i></i></p><h1>Beatriz</h1></div>
+    <p class="intro-note">Fotografias, expressões<br>e diferentes versões.</p>
+  </section>
+  <section class="gallery" id="gallery" aria-label="Galeria de fotografias">
+    <button class="photo photo-tall" data-index="0" aria-label="Ampliar fotografia 1"><img src="fotos/beatriz-01.jpg" alt="Beatriz em ensaio fotográfico preto e branco" fetchpriority="high"></button>
+    <button class="photo" data-index="1" aria-label="Ampliar fotografia 2"><img src="fotos/beatriz-02.jpg" alt="Beatriz em ensaio fotográfico colorido" loading="lazy"></button>
+    <button class="photo" data-index="2" aria-label="Ampliar fotografia 3"><img src="fotos/beatriz-03.jpg" alt="Retrato de Beatriz em preto e branco" loading="lazy"></button>
+    <button class="photo photo-offset" data-index="3" aria-label="Ampliar fotografia 4"><img src="fotos/beatriz-04.jpg" alt="Beatriz sorrindo em ensaio fotográfico" loading="lazy"></button>
+    <button class="photo" data-index="4" aria-label="Ampliar fotografia 5"><img src="fotos/beatriz-05.jpg" alt="Beatriz em pose de perfil" loading="lazy"></button>
+    <button class="photo photo-wide" data-index="5" aria-label="Ampliar fotografia 6"><img src="fotos/beatriz-06.jpg" alt="Retrato de Beatriz em ensaio fotográfico" loading="lazy"></button>
+  </section>
+</main>
+<footer><span>© <b id="year"></b> BEATRIZ</span><span>PORTFÓLIO</span></footer>
+<dialog id="viewer" class="viewer">
+  <button class="close" id="close" aria-label="Fechar">×</button>
+  <button class="arrow left" id="prev" aria-label="Foto anterior">‹</button>
+  <figure><img id="large" alt=""><figcaption id="count"></figcaption></figure>
+  <button class="arrow right" id="next" aria-label="Próxima foto">›</button>
+</dialog>
+<script src="script.js"></script>
+</body></html>
